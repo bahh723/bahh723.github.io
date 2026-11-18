@@ -66,7 +66,7 @@ One file of slides may be used for multiple lectures. Check Piazza for the recor
 | 11/4 |  Stackelberg equilibrium  |  | [Recording](https://virginia.zoom.us/rec/share/bunkkLOuhCKoPfpdNdRy85FEFxSOZlYqSqI01C_6V6n7tJfH9ck71IB8OrfuiZYT.SXdjt1FeTxeSRMew){:target="_blank"} | [HW3](/oolg2026fa_files/HW3.pdf){:target="_blank"} (due on 11/12) |
 | 11/9 | Algorithmic collusion <br> (guest lecture by Gustavo Moreira) | [Slides](https://drive.google.com/file/d/1a3d719k4MqZ5h9LRhfB2r2rRzWu7c6ew/view?usp=drive_link){:target="_blank"} | [Recording](https://virginia.zoom.us/rec/share/uo6itwkST2-BlqckjOIuW_uwZr4ex8xc3MoWT73r66JzxptLYwkxOyCWlr2b5hK4.VP7d2lHsWYJd19tQ){:target="_blank"} |  |
 | 11/11 | Bayesian persuasion |  | [Recording](https://virginia.zoom.us/rec/share/yZZk1pVtyQKSnN3y2bmRm2Fnw6DPjXT4NLz5Kr7Z2PYAFECmcrG3DjfdDCqetU3y.sBnoS1QW1RKwVQFI){:target="_blank"} |  |
-| 11/16 |  |  |  |  |
+| 11/16 | Price of anarchy and smooth games | [Slides](/oolg2026fa_files/PoA.pdf){:target="_blank"}  | [Recording](https://virginia.zoom.us/rec/share/-BqM-tltBI_JgQ9dNehlsOoPsAQa80Osfrg0x24CZ4KhwMVXTK0Cmc0wL70w-RE_.IbSjowWTfl8zGgYd){:target="_blank"} |  |
 | 11/18 | **Quiz 2** |  |  |  |
 | 11/23 | **Student presentation** (remote): Differential privacy, online conformal prediction  |  |  |  |
 | 11/25 | <span style="color:#aaaaaa">Thanksgiving recess (no class)</span> |  |  |  |
