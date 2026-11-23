@@ -25,7 +25,7 @@ The publication list can also be found on [Google Scholar](https://scholar.googl
 
 - **Follow the Perturbed Leader for Linear Bandits: $$\small\sqrt{\mathsf{T}}$$ Regret over General Action Sets**    
 Chen-Yu Wei   
-[[arXiv](https://arxiv.org/pdf/2610.17818){:target="_blank"}]   
+[[arXiv](https://arxiv.org/pdf/2610.17818){:target="_blank"}] [[slides](/document/ftpl-linear-bandits.pdf){:target="_blank"}]    
 
 
 ## Publications 
