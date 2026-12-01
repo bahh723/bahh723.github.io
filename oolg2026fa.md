@@ -70,7 +70,7 @@ One file of slides may be used for multiple lectures. Check Piazza for the recor
 | 11/18 | **Quiz 2** |  |  |  |
 | 11/23 | **Student presentation** (remote): Differential privacy, online conformal prediction  |  | [Recording](https://virginia.zoom.us/rec/share/FLyh4IJwfLmaAk9MKjUIGPVCo4t5bMSJ9j3sO0xjReiO2kFAlQrqx2Bg2a0AprF8.3I6RJ_NtvAunir9r){:target="_blank"} |  |
 | 11/25 | <span style="color:#aaaaaa">Thanksgiving recess (no class)</span> |  |  |  |
-| 11/30 | **Student presentation** (remote): Human-AI collaboration |  |  | [HW4](/oolg2026fa_files/HW4.pdf){:target="_blank"} (due on 12/10) |
+| 11/30 | **Student presentation** (remote): Human-AI collaboration |  | [Recording](https://virginia.zoom.us/rec/share/4jwtHQ1dWIAwaO4xLsCMDge_MnEV3CkEprrzQp9lrTiFeO_mzCMh7Hs0soxS_77R.9XcZTkBGVFR7U5Rx){:target="_blank"} | [HW4](/oolg2026fa_files/HW4.pdf){:target="_blank"} (due on 12/10) |
 | 12/2 | **Student presentation** (remote): Multi-distribution learning, omniprediction |  |  |  |
 | 12/7 | **Student presentation** (remote): Incentive design, counterfactual regret minimization |  |  |  |
 
