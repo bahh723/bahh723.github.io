@@ -60,7 +60,7 @@ Haolin Liu, Dian Yu, Sidi Lu, Yujun Zhou, Rui Liu, Zhenwen Liang, Haitao Mi, Che
 
 - **Proximal Regret and Proximal Correlated Equilibria: A New Tractable Solution Concept for Online Learning and Games**   
 (&alpha;-&beta;) Yang Cai, Constantinos Daskalakis, Haipeng Luo, Chen-Yu Wei, Weiqiang Zheng    
-*STOC 2026* [[arXiv](https://arxiv.org/pdf/2511.01852){:target="_blank"}] [[reviews](/document/review-proximal.pdf){:target="_blank"}] 
+*STOC 2026* [[arXiv](https://arxiv.org/pdf/2511.01852){:target="_blank"}] [[reviews](/document/review-proximal.pdf){:target="_blank"}] [[slides](/document/proximal-regret.pdf){:target="_blank"}]   
 
 
 - **Learning Discriminative Process Reward Models without Step Labels**   
