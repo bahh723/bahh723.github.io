@@ -24,13 +24,13 @@ Chen-Yu Wei
 
 - **Reverse-KL Policy Distillation: Statistical Guarantees and Limits**    
 (&alpha;-&beta;) Haolin Liu, Chen-Yu Wei, Julian Zimmert   
-*ICLR 2027* [[arXiv](https://arxiv.org/pdf/2610.30844){:target="_blank"}]   
+*ICLR 2027* [[arXiv](https://arxiv.org/pdf/2610.30844){:target="_blank"}] [[openreview](https://openreview.net/forum?id=KQuj6oq5pu){:target="_blank"}]  
 
 
 
 - **A Computationally Efficient and Rate-Optimal Algorithm for Adversarial Linear MDPs with (Aggregate) Bandit Feedback**   
 (&alpha;-&beta;) Haolin Liu, Chen-Yu Wei, Hanbin Zhou    
-*ICLR 2027* [[arXiv](https://arxiv.org/pdf/2610.30801){:target="_blank"}]   
+*ICLR 2027* [[arXiv](https://arxiv.org/pdf/2610.30801){:target="_blank"}] [[openreview](https://openreview.net/forum?id=vIKL50JGOJ){:target="_blank"}]  
 
 
 
